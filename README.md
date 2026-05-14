@@ -1,20 +1,38 @@
-<!-- run server -->
+# Kronako Hugo Source
 
-$ hugo server -D
+This repository contains the Hugo source for `jacobgiberson.com`.
 
-<!-- http://localhost:1313/projects/veracode/ -->
+## Local Development
 
-<!-- to create a new item -->
+Run the local development server with draft content enabled:
 
-$ hugo new paintings/2-8.md
+```sh
+hugo server -D
+```
 
-<!-- hugo new project-name/item.md -->
+The default local URL is `http://localhost:1313/`.
 
-<!-- go here to get css classes -->
+## Production Build
 
-https://www.w3schools.com/w3css/default.asp
+Build the production site with:
 
-<!-- notes -->
+```sh
+hugo
+```
+
+The generated site outputs to `public/` by default. The current publishing path remains the sibling `jakegibs617.github.io` repository for GitHub Pages output until the deployment workflow is revisited later in the redesign.
+
+## Creating Content
+
+Create new content with Hugo archetypes:
+
+```sh
+hugo new paintings/example-title.md
+hugo new photos/example-title.md
+hugo new projects/example-title.md
+```
+
+## Notes
 
 - create dir in layouts for projects and define list for that project
 

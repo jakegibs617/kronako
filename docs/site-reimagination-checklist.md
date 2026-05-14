@@ -1,0 +1,186 @@
+# Kronako Site Reimagination Implementation Checklist
+
+## 1. Project Setup
+
+- [x] Confirm branch is `reimagine-site`.
+- [x] Confirm Hugo builds locally with `hugo`.
+- [x] Document local dev command: `hugo server -D`.
+- [x] Document production build command.
+- [x] Decide whether to keep `jakegibs617.github.io` as the generated output repo.
+
+Notes:
+
+- `git status --short --branch` confirmed the source repo is on `reimagine-site`.
+- `hugo` builds successfully with Hugo `v0.161.1+extended+withdeploy`.
+- Build currently emits known cleanup warnings for deprecated `languageCode` and raw HTML in photo pages; those are tracked in Section 2.
+- Local and production commands are documented in `README.md`.
+- Keep the sibling `jakegibs617.github.io` repository as generated GitHub Pages output for this phase.
+
+## 2. Technical Cleanup
+
+- [ ] Remove committed `.DS_Store` files.
+- [ ] Confirm `.gitignore` ignores `.DS_Store` at all levels.
+- [ ] Update Hugo config from deprecated `languageCode` to `locale`.
+- [ ] Resolve raw HTML warnings in photo content.
+- [ ] Review whether `themes/kronako` is still needed.
+- [ ] Review whether old Lightbox files should be kept, replaced, or removed.
+- [ ] Run a clean Hugo build after cleanup.
+
+## 3. Content Audit
+
+- [ ] Inventory all painting pages.
+- [ ] Inventory all photo pages.
+- [ ] Inventory all project pages.
+- [ ] Identify missing images.
+- [ ] Identify inconsistent front matter.
+- [ ] Identify artwork pages that need descriptions.
+- [ ] Identify artwork pages that need better titles or slugs.
+- [ ] Decide whether blog content stays in the redesign.
+
+## 4. Content Model
+
+- [ ] Define final front matter fields for artworks.
+- [ ] Update painting archetype.
+- [ ] Update photo archetype.
+- [ ] Add optional fields for year, medium, dimensions, series, availability, featured, image, and alt text.
+- [ ] Add `featured` or `selected` metadata to homepage works.
+- [ ] Add `weight` metadata for manual ordering.
+- [ ] Normalize tags across paintings/photos/projects.
+
+## 5. Information Architecture
+
+- [ ] Confirm top-level nav items.
+- [ ] Decide whether Contact is its own page or part of About.
+- [ ] Decide whether paintings/photos remain separate or become one unified work archive.
+- [ ] Decide whether projects should be prominent or secondary.
+- [ ] Confirm final URL structure.
+- [ ] Add redirects or aliases for any changed URLs.
+
+## 6. Design Foundation
+
+- [ ] Define typography system.
+- [ ] Define color palette.
+- [ ] Define spacing scale.
+- [ ] Define image ratios and grid behavior.
+- [ ] Create base page width and layout containers.
+- [ ] Create reusable button/link styles.
+- [ ] Create responsive breakpoints.
+- [ ] Test baseline design on mobile and desktop.
+
+## 7. Layout Templates
+
+- [ ] Rebuild `layouts/_default/baseof.html`.
+- [ ] Rebuild site head partials.
+- [ ] Rebuild header/nav partial.
+- [ ] Rebuild footer partial.
+- [ ] Rebuild homepage template.
+- [ ] Rebuild section list template.
+- [ ] Rebuild single artwork template.
+- [ ] Add reusable artwork card partial.
+- [ ] Add reusable metadata partial.
+- [ ] Add previous/next navigation partial.
+
+## 8. Homepage
+
+- [ ] Show selected works immediately.
+- [ ] Add curated homepage ordering.
+- [ ] Add entry links to Paintings, Photos, Projects, and About.
+- [ ] Include concise artist/site identity.
+- [ ] Avoid oversized intro copy that delays artwork.
+- [ ] Verify homepage has strong mobile composition.
+
+## 9. Artwork Index Pages
+
+- [ ] Build painting archive page.
+- [ ] Build photo archive page.
+- [ ] Display thumbnail, title, year, and medium/category.
+- [ ] Add empty-state handling if metadata is missing.
+- [ ] Add optional filters or archive controls.
+- [ ] Verify archive pages work without JavaScript.
+- [ ] Verify archive pages on mobile.
+
+## 10. Artwork Detail Pages
+
+- [ ] Display main artwork image prominently.
+- [ ] Display title and metadata.
+- [ ] Display description/body content.
+- [ ] Add previous/next links.
+- [ ] Add back-to-section link.
+- [ ] Add improved full-image/lightbox behavior.
+- [ ] Verify pages with incomplete metadata still look good.
+
+## 11. About And Contact
+
+- [ ] Draft updated artist statement.
+- [ ] Draft concise bio.
+- [ ] Add contact email/link.
+- [ ] Add social/profile links if desired.
+- [ ] Add optional CV/exhibitions block.
+- [ ] Style About page consistently with portfolio pages.
+
+## 12. Images
+
+- [ ] Locate all source artwork images.
+- [ ] Standardize image paths.
+- [ ] Add alt text for each artwork image.
+- [ ] Optimize image sizes for web.
+- [ ] Add responsive image handling if feasible.
+- [ ] Confirm lightbox/full-view images load correctly.
+- [ ] Check for broken image links.
+
+## 13. Accessibility
+
+- [ ] Ensure semantic heading order.
+- [ ] Add meaningful alt text.
+- [ ] Ensure keyboard navigation works.
+- [ ] Ensure visible focus states.
+- [ ] Check color contrast.
+- [ ] Avoid text overlapping images or controls.
+- [ ] Test with reduced viewport widths.
+
+## 14. SEO And Sharing
+
+- [ ] Add per-page titles.
+- [ ] Add per-page descriptions.
+- [ ] Add Open Graph metadata.
+- [ ] Add social preview images where useful.
+- [ ] Confirm sitemap generation.
+- [ ] Confirm canonical URLs.
+- [ ] Confirm `CNAME` behavior in published repo.
+
+## 15. Build And Deploy Workflow
+
+- [ ] Decide generated output destination.
+- [ ] Add deploy instructions to README.
+- [ ] Add optional deploy script.
+- [ ] Build `kronako` into `jakegibs617.github.io`.
+- [ ] Review generated output diff.
+- [ ] Commit source changes in `kronako`.
+- [ ] Commit generated output in `jakegibs617.github.io`.
+- [ ] Push both repositories.
+
+## 16. QA
+
+- [ ] Run `hugo`.
+- [ ] Run `hugo server -D` and inspect locally.
+- [ ] Check homepage.
+- [ ] Check paintings archive.
+- [ ] Check photos archive.
+- [ ] Check project pages.
+- [ ] Check about/contact.
+- [ ] Check at least three artwork detail pages.
+- [ ] Check desktop viewport.
+- [ ] Check tablet viewport.
+- [ ] Check mobile viewport.
+- [ ] Check browser console for errors.
+- [ ] Check for broken links.
+- [ ] Check generated published output.
+
+## 17. Launch Readiness
+
+- [ ] Confirm final content selection.
+- [ ] Confirm final artist name/site branding.
+- [ ] Confirm no private or placeholder content is published.
+- [ ] Confirm generated site has expected custom domain files.
+- [ ] Confirm GitHub Pages repo is clean after build.
+- [ ] Confirm live site updates after push.
