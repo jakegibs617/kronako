@@ -74,12 +74,20 @@ Notes:
 
 ## 5. Information Architecture
 
-- [ ] Confirm top-level nav items.
-- [ ] Decide whether Contact is its own page or part of About.
-- [ ] Decide whether paintings/photos remain separate or become one unified work archive.
-- [ ] Decide whether projects should be prominent or secondary.
-- [ ] Confirm final URL structure.
-- [ ] Add redirects or aliases for any changed URLs.
+- [x] Confirm top-level nav items.
+- [x] Decide whether Contact is its own page or part of About.
+- [x] Decide whether paintings/photos remain separate or become one unified work archive.
+- [x] Decide whether projects should be prominent or secondary.
+- [x] Confirm final URL structure.
+- [x] Add redirects or aliases for any changed URLs.
+
+Notes:
+
+- IA decisions are documented in `docs/information-architecture.md`.
+- Top-level nav is Home, Paintings, Photos, Projects, About.
+- Contact will live in About for the first redesign pass.
+- Paintings and photos remain separate archives.
+- No URLs changed in this pass, so no aliases are currently required.
 
 ## 6. Design Foundation
 
