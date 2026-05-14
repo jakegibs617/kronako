@@ -18,13 +18,23 @@ Notes:
 
 ## 2. Technical Cleanup
 
-- [ ] Remove committed `.DS_Store` files.
-- [ ] Confirm `.gitignore` ignores `.DS_Store` at all levels.
-- [ ] Update Hugo config from deprecated `languageCode` to `locale`.
-- [ ] Resolve raw HTML warnings in photo content.
-- [ ] Review whether `themes/kronako` is still needed.
-- [ ] Review whether old Lightbox files should be kept, replaced, or removed.
-- [ ] Run a clean Hugo build after cleanup.
+- [x] Remove committed `.DS_Store` files.
+- [x] Confirm `.gitignore` ignores `.DS_Store` at all levels.
+- [x] Update Hugo config from deprecated `languageCode` to `locale`.
+- [x] Resolve raw HTML warnings in photo content.
+- [x] Review whether `themes/kronako` is still needed.
+- [x] Review whether old Lightbox files should be kept, replaced, or removed.
+- [x] Run a clean Hugo build after cleanup.
+
+Notes:
+
+- Removed tracked `.DS_Store` files from the source tree and old vendored Lightbox package output.
+- `.gitignore` now uses `**/.DS_Store` so macOS metadata is ignored at every depth.
+- `config.toml` now uses `locale = "en-US"` for current Hugo compatibility.
+- Goldmark raw HTML rendering is enabled because the existing photo pages intentionally use inline HTML image grids. These pages can be converted to shortcodes or richer page templates during the visual redesign.
+- `themes/kronako` only contains a placeholder `index.html` and is not referenced by `config.toml`; leave it for now and remove it when the new layout system lands.
+- Keep the old Lightbox files for the current site because `layouts/partials/painting.html`, `layouts/partials/stylesheets.html`, and `layouts/partials/footer.html` still reference them. Replace with a cleaner full-view interaction in Section 10.
+- A clean `hugo` build now completes without warnings or errors.
 
 ## 3. Content Audit
 
