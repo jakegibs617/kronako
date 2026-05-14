@@ -2,7 +2,20 @@
 title: "Interior Painting"
 date: 2018-12-10T06:38:02-05:00
 draft: false
+year: "2018"
+medium: "Photography"
+dimensions: ""
+series: "Interior painting documentation"
+availability: ""
+featured: false
+weight: 20
+tags:
+  - photo
+  - photography
+  - interior
+  - documentation
 image: https://res.cloudinary.com/jakegibs617/image/upload/f_auto,q_99/v1544441430/UNADJUSTEDNONRAW_thumb_1e66.png
+alt: "Interior painting documentation showing staged room color options and finished room photos."
 ---
 
 <p>This was a paint job I took where I first started by using photoshop to help my client decide a color for the walls. After a few rounds of feedback and design, my client made a choice to go with a blue in the bedroom, yellow in the living room, blue in the kitchen and yellow in the laundry room.</p>

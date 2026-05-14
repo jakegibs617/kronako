@@ -56,13 +56,21 @@ Notes:
 
 ## 4. Content Model
 
-- [ ] Define final front matter fields for artworks.
-- [ ] Update painting archetype.
-- [ ] Update photo archetype.
-- [ ] Add optional fields for year, medium, dimensions, series, availability, featured, image, and alt text.
-- [ ] Add `featured` or `selected` metadata to homepage works.
-- [ ] Add `weight` metadata for manual ordering.
-- [ ] Normalize tags across paintings/photos/projects.
+- [x] Define final front matter fields for artworks.
+- [x] Update painting archetype.
+- [x] Update photo archetype.
+- [x] Add optional fields for year, medium, dimensions, series, availability, featured, image, and alt text.
+- [x] Add `featured` or `selected` metadata to homepage works.
+- [x] Add `weight` metadata for manual ordering.
+- [x] Normalize tags across paintings/photos/projects.
+
+Notes:
+
+- Final artwork front matter is documented in `docs/content-model.md`.
+- Painting and photo archetypes now include optional redesign metadata.
+- Existing painting/photo pages now include `year`, `series`, `availability`, `featured`, `weight`, normalized `tags`, and `alt`.
+- `dateCreated` remains on painting pages for compatibility with the current templates until detail templates migrate to `year`.
+- Project taxonomy should be revisited when project cards are redesigned; the only current project has no image-driven archive metadata yet.
 
 ## 5. Information Architecture
 

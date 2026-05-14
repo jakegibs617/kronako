@@ -2,7 +2,16 @@
 title: "{{ replace .Name "-" " " | title }}"
 date: {{ .Date }}
 draft: false
-medium: tbd
-dateCreated: 2021
-image: 
+year: ""
+medium: ""
+dimensions: ""
+series: ""
+availability: "unknown"
+featured: false
+weight: 100
+tags:
+  - painting
+image: ""
+alt: ""
+dateCreated: ""
 ---
