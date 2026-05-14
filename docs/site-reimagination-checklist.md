@@ -91,14 +91,20 @@ Notes:
 
 ## 6. Design Foundation
 
-- [ ] Define typography system.
-- [ ] Define color palette.
-- [ ] Define spacing scale.
-- [ ] Define image ratios and grid behavior.
-- [ ] Create base page width and layout containers.
-- [ ] Create reusable button/link styles.
-- [ ] Create responsive breakpoints.
-- [ ] Test baseline design on mobile and desktop.
+- [x] Define typography system.
+- [x] Define color palette.
+- [x] Define spacing scale.
+- [x] Define image ratios and grid behavior.
+- [x] Create base page width and layout containers.
+- [x] Create reusable button/link styles.
+- [x] Create responsive breakpoints.
+- [x] Test baseline design on mobile and desktop.
+
+Notes:
+
+- Design tokens and baseline CSS are implemented in `static/css/styles.css`.
+- The design foundation is documented in `docs/design-foundation.md`.
+- Baseline responsive behavior was checked locally on desktop and mobile widths after the CSS pass.
 
 ## 7. Layout Templates
 

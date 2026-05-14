@@ -1,16 +1,11 @@
 .w3-content {
-    max-width: 100%;
-    padding: 0;
-    margin-top: 25px;
+    max-width: var(--container);
+    margin-top: 0;
 }
 
 .w3-top {
     top: auto;
     bottom: 0;
-}
-
-.w3-content {
-    margin-top: 0px;
 }
 
 .lb-outerContainer {
