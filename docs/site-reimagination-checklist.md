@@ -38,14 +38,21 @@ Notes:
 
 ## 3. Content Audit
 
-- [ ] Inventory all painting pages.
-- [ ] Inventory all photo pages.
-- [ ] Inventory all project pages.
-- [ ] Identify missing images.
-- [ ] Identify inconsistent front matter.
-- [ ] Identify artwork pages that need descriptions.
-- [ ] Identify artwork pages that need better titles or slugs.
-- [ ] Decide whether blog content stays in the redesign.
+- [x] Inventory all painting pages.
+- [x] Inventory all photo pages.
+- [x] Inventory all project pages.
+- [x] Identify missing images.
+- [x] Identify inconsistent front matter.
+- [x] Identify artwork pages that need descriptions.
+- [x] Identify artwork pages that need better titles or slugs.
+- [x] Decide whether blog content stays in the redesign.
+
+Notes:
+
+- Full audit lives in `docs/content-audit.md`.
+- Inventory found 15 painting pages, 3 photo pages, 1 project page, 1 blog page, and 1 About page.
+- All painting/photo `image` URLs returned HTTP 200 when checked with `curl -L`.
+- Blog content should stay in the repo for now, but remain outside primary redesign navigation unless the content strategy changes.
 
 ## 4. Content Model
 
