@@ -1,12 +1,14 @@
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<div class="w3-top">
-  <div class="w3-bar w3-black">
-    <a href="/" class="w3-bar-item w3-button ">Home</a>
-    <a href="/paintings" class="w3-bar-item w3-button">Paintings</a>
-    <a href="/photos" class="w3-bar-item w3-button">Photos</a>
-    <a href="/projects" class="w3-bar-item w3-button">Projects</a>
-    <a href="/about" class="w3-bar-item w3-button">About</a>
-  </div>
-</div>
+{{ $current := . }}
+<nav class="site-nav" aria-label="Primary navigation">
+	{{ range slice
+		(dict "label" "Home" "url" "/")
+		(dict "label" "Paintings" "url" "/paintings/")
+		(dict "label" "Photos" "url" "/photos/")
+		(dict "label" "Projects" "url" "/projects/")
+		(dict "label" "About" "url" "/about/")
+	}}
+		{{ $url := .url | relURL }}
+		{{ $isCurrent := or (eq $current.RelPermalink $url) (and (ne .url "/") (eq (printf "/%s/" $current.Section) $url)) }}
+		<a href="{{ $url }}" {{ if $isCurrent }}aria-current="page"{{ end }}>{{ .label }}</a>
+	{{ end }}
+</nav>

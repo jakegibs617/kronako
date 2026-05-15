@@ -1,21 +1,18 @@
-
 {{ define "main" }}
-<a href="/"><div class="site-name"></div></a>
-<div class="grid">
-	<!-- {{ range (.Paginator 20).Pages.ByDate.Reverse }} -->
+	<header class="page-header">
+		<p class="eyebrow">Archive</p>
+		<h1>{{ .Title }}</h1>
+		{{ with .Description }}<p>{{ . }}</p>{{ end }}
+	</header>
 
-	<div class="card">
-		<a href="{{.Permalink }}">
-			<div class=" featured-image">
-				<img src="{{ .Params.Image }}">
-				<br>
-				<p>{{ .Title }}</p>
-			</div>
-		</a>
-	</div>
-	<!-- {{ end }} -->
-</div>
-
-	<!-- {{ template "_internal/pagination.html" . }} -->
-
+	{{ $pages := sort .Pages "Params.weight" "asc" }}
+	{{ if gt (len $pages) 0 }}
+		<div class="artwork-grid">
+			{{ range $pages }}
+				{{ partial "artwork-card" . }}
+			{{ end }}
+		</div>
+	{{ else }}
+		<p class="empty-state">There is no published work in this section yet.</p>
+	{{ end }}
 {{ end }}

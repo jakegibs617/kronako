@@ -1,0 +1,11 @@
+{{ $items := slice }}
+{{ with .Params.year }}{{ $items = $items | append . }}{{ end }}
+{{ with .Params.medium }}{{ $items = $items | append . }}{{ end }}
+{{ with .Params.dimensions }}{{ $items = $items | append . }}{{ end }}
+{{ with .Params.series }}{{ $items = $items | append . }}{{ end }}
+{{ with .Params.availability }}
+	{{ if ne . "unknown" }}{{ $items = $items | append (humanize .) }}{{ end }}
+{{ end }}
+{{ if gt (len $items) 0 }}
+	<p class="metadata">{{ delimit $items " / " }}</p>
+{{ end }}

@@ -1,29 +1,38 @@
-
 {{ define "main" }}
-	<a href="/"><div class="site-name"></div></a>
-		
-		<!-- about page only -->
-		{{ if eq .Params.Title "About" }}
-			<h2 class="single-title">{{ .Page.Title }}</h2>
-			<div class="content">
-				{{ partial "about" . }}
+	{{ if in (slice "paintings" "photos") .Type }}
+		<article class="artwork-detail">
+			<div class="artwork-detail__media">
+				{{ with .Params.image }}
+					<a href="{{ . }}" aria-label="Open full image">
+						<img src="{{ . }}" alt="{{ $.Params.alt | default $.Title }}">
+					</a>
+				{{ end }}
 			</div>
-		{{ end }}
-		<!-- end about page only -->
-		
-
-		<!-- if painting page only -->
-		{{ if eq .Type "paintings" }}
-			<div class="content">
-				{{ partial "painting" . }}
+			<div class="artwork-detail__content">
+				<a class="back-link" href="{{ printf "/%s/" .Section | relURL }}">Back to {{ humanize .Section }}</a>
+				<h1>{{ .Title }}</h1>
+				{{ partial "metadata" . }}
+				{{ with .Content }}
+					<div class="prose">{{ . }}</div>
+				{{ end }}
+				{{ with .Params.purchase_link }}
+					<a class="button" href="{{ . }}" target="_blank" rel="noreferrer">Buy Print</a>
+				{{ end }}
 			</div>
-		{{ end }}
-		<!-- end painting page only -->
-	
-<br>
-<br>
-<br>
-<br>
+		</article>
+		{{ partial "previous-next" . }}
+	{{ else }}
+		<article class="page-content">
+			<header class="page-header">
+				<h1>{{ .Title }}</h1>
+			</header>
+			<div class="prose">
+				{{ if eq .Type "page" }}
+					{{ partial "about" . }}
+				{{ else }}
+					{{ .Content }}
+				{{ end }}
+			</div>
+		</article>
+	{{ end }}
 {{ end }}
-
-

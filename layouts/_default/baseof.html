@@ -1,17 +1,12 @@
-<!DOCTYPE html>
-
-<html>
-{{ partial "head" . }}
-<body>
-	{{ partial "nav" . }}
-
-	<div class="w3-container w3-content">
-	{{ block "main" . }}
-	{{ end }}
-	</div>
-
-</body>
-	<footer>
+<!doctype html>
+<html lang="{{ site.Language.Locale | default "en-US" }}">
+	{{ partial "head" . }}
+	<body>
+		{{ partial "gtm" . }}
+		{{ partial "header" . }}
+		<main id="main-content" class="site-main">
+			{{ block "main" . }}{{ end }}
+		</main>
 		{{ partial "footer" . }}
-	</footer>
+	</body>
 </html>

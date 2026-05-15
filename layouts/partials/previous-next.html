@@ -1,0 +1,20 @@
+{{ if or .PrevInSection .NextInSection }}
+	<nav class="work-nav" aria-label="Artwork navigation">
+		{{ with .NextInSection }}
+			<a class="work-nav__link" href="{{ .RelPermalink }}">
+				<span>Previous</span>
+				<strong>{{ .Title }}</strong>
+			</a>
+		{{ else }}
+			<span class="work-nav__empty" aria-hidden="true"></span>
+		{{ end }}
+		{{ with .PrevInSection }}
+			<a class="work-nav__link work-nav__link--next" href="{{ .RelPermalink }}">
+				<span>Next</span>
+				<strong>{{ .Title }}</strong>
+			</a>
+		{{ else }}
+			<span class="work-nav__empty" aria-hidden="true"></span>
+		{{ end }}
+	</nav>
+{{ end }}

@@ -108,16 +108,24 @@ Notes:
 
 ## 7. Layout Templates
 
-- [ ] Rebuild `layouts/_default/baseof.html`.
-- [ ] Rebuild site head partials.
-- [ ] Rebuild header/nav partial.
-- [ ] Rebuild footer partial.
-- [ ] Rebuild homepage template.
-- [ ] Rebuild section list template.
-- [ ] Rebuild single artwork template.
-- [ ] Add reusable artwork card partial.
-- [ ] Add reusable metadata partial.
-- [ ] Add previous/next navigation partial.
+- [x] Rebuild `layouts/_default/baseof.html`.
+- [x] Rebuild site head partials.
+- [x] Rebuild header/nav partial.
+- [x] Rebuild footer partial.
+- [x] Rebuild homepage template.
+- [x] Rebuild section list template.
+- [x] Rebuild single artwork template.
+- [x] Add reusable artwork card partial.
+- [x] Add reusable metadata partial.
+- [x] Add previous/next navigation partial.
+
+Notes:
+
+- Replaced the legacy W3/lightbox page shell with semantic base, head, header/nav, and footer templates.
+- Added reusable `artwork-card`, `metadata`, and `previous-next` partials for archive, homepage, and artwork detail templates.
+- Rebuilt the homepage, section list, and single templates around the standardized artwork metadata.
+- Removed W3CSS and Lightbox stylesheet/script loading from the active layout stack; old assets remain in the tree until the image workflow is revisited.
+- A clean `hugo` build completes without warnings or errors after the template pass.
 
 ## 8. Homepage
 

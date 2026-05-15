@@ -1,23 +1,23 @@
-<!DOCTYPE html>
+{{ define "main" }}
+	{{ $featured := where site.RegularPages "Params.featured" true }}
+	{{ $featured = sort $featured "Params.weight" "asc" }}
+	<section class="home-gallery" aria-labelledby="home-title">
+		<div class="home-gallery__intro">
+			<p class="eyebrow">Selected work</p>
+			<h1 id="home-title">Jacob Giberson</h1>
+			<p>Paintings, photography, and projects from the studio archive.</p>
+		</div>
+		<div class="artwork-grid artwork-grid--featured">
+			{{ range first 8 $featured }}
+				{{ partial "artwork-card" . }}
+			{{ end }}
+		</div>
+	</section>
 
-<html>
-  {{ partial "head" . }}
-  <body
-    style="
-      background-image: url(https://res.cloudinary.com/jakegibs617/image/upload/c_crop,h_800,q_auto:best,w_1000,y_675/v1619694470/pondering_through_fog.jpg);
-    "
-  >
-    {{ partial "nav" . }} {{ partial "gtm" . }}
-
-    <div class="homeMenu">
-      <li class="homemenu-links">
-        <a href="/paintings">Paintings</a>
-        <a href="/about">About</a>
-      </li>
-    </div>
-
-    <!-- <br> -->
-    {{ partial "welcome" . }} {{ partial "footer" . }}
-    <br />
-  </body>
-</html>
+	<nav class="entry-links" aria-label="Portfolio sections">
+		<a href="{{ "/paintings/" | relURL }}">Paintings</a>
+		<a href="{{ "/photos/" | relURL }}">Photos</a>
+		<a href="{{ "/projects/" | relURL }}">Projects</a>
+		<a href="{{ "/about/" | relURL }}">About</a>
+	</nav>
+{{ end }}

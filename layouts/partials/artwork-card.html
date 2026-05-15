@@ -1,0 +1,13 @@
+<article class="artwork-card">
+	<a href="{{ .RelPermalink }}">
+		{{ with .Params.image }}
+			<img src="{{ . }}" alt="{{ $.Params.alt | default $.Title }}">
+		{{ else }}
+			<div class="artwork-card__placeholder" aria-hidden="true"></div>
+		{{ end }}
+		<div class="artwork-card__body">
+			<h2>{{ .Title }}</h2>
+			{{ partial "metadata" . }}
+		</div>
+	</a>
+</article>
