@@ -3,7 +3,7 @@
 ## Summary
 
 - Paintings: 15 pages in `content/paintings`.
-- Photos: 3 pages in `content/photos`.
+- Photos: 2 pages in `content/photos`.
 - Projects: 1 page in `content/projects`.
 - Blog: 1 page in `content/blogs`.
 - About: 1 page at `content/about.md`.
@@ -35,7 +35,6 @@
 | --- | --- | --- |
 | `content/photos/interior-painting.md` | Interior Painting | OK |
 | `content/photos/panorama.md` | Panorama | OK |
-| `content/photos/realestate-newton.md` | Real Estate Newton Property | OK |
 
 ## Projects
 
@@ -62,6 +61,10 @@
 - Painting pages currently have no body descriptions.
 - Photo pages have body copy, but much of the visual structure is inline HTML that should eventually become template or shortcode-driven.
 - About content should be rewritten during the About and Contact section.
+
+## Retired Content
+
+- `content/photos/realestate-newton.md` was removed from the launch path to retire the real estate photography portion of the site.
 
 ## Titles And Slugs To Review
 

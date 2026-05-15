@@ -44,5 +44,5 @@ alt: "Concrete Organism, a 2013 spray paint and concrete work on canvas by Jacob
 
 - Type tags: `painting`, `photo`, `project`.
 - Painting medium tags: `acrylic`, `oil`, `spray-paint`, `ink`, `graphite`, `concrete`, `canvas`, `paper`, `panel`.
-- Photo tags: `photography`, `interior`, `real-estate`, `documentation`.
+- Photo tags: `photography`, `interior`, `documentation`.
 - Project tags: `project`.
