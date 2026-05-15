@@ -1,5 +1,25 @@
-{{ $description := .Description | default .Summary | plainify | default "Paintings, photography, projects, and studio notes from artist Jacob Giberson." }}
-{{ $image := .Params.image | default "https://res.cloudinary.com/jakegibs617/image/upload/v1619694470/pondering_through_fog.jpg" }}
+{{ $defaultDescription := "Paintings, photography, projects, and studio notes from artist Jacob Giberson." }}
+{{ $description := .Description }}
+{{ if not $description }}
+	{{ if in (slice "paintings" "photos") .Type }}
+		{{ $details := slice }}
+		{{ $pageTitle := strings.TrimSuffix "." .Title }}
+		{{ with .Params.year }}{{ $details = $details | append . }}{{ end }}
+		{{ with .Params.medium }}{{ $details = $details | append . }}{{ end }}
+		{{ $description = printf "%s by Jacob Giberson" $pageTitle }}
+		{{ if gt (len $details) 0 }}
+			{{ $description = printf "%s, %s." $description (delimit $details ", ") }}
+		{{ else }}
+			{{ $description = printf "%s." $description }}
+		{{ end }}
+	{{ else if .IsSection }}
+		{{ $description = printf "Browse %s by Jacob Giberson." (.Title | lower) }}
+	{{ else }}
+		{{ $description = .Summary | plainify | default $defaultDescription }}
+	{{ end }}
+{{ end }}
+{{ $image := .Params.image | default "https://res.cloudinary.com/jakegibs617/image/upload/f_auto,q_auto/v1619694470/pondering_through_fog.jpg" }}
+{{ $title := cond .IsHome site.Title (printf "%s | %s" .Title site.Title) }}
 <meta name="description" content="{{ $description }}">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="{{ .Permalink }}">
@@ -7,6 +27,10 @@
 <meta property="og:site_name" content="{{ site.Title }}">
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
 <meta property="og:url" content="{{ .Permalink }}">
-<meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}">
+<meta property="og:title" content="{{ $title }}">
 <meta property="og:description" content="{{ $description }}">
 <meta property="og:image" content="{{ $image }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ $description }}">
+<meta name="twitter:image" content="{{ $image }}">

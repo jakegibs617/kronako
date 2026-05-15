@@ -242,13 +242,23 @@ Notes:
 
 ## 14. SEO And Sharing
 
-- [ ] Add per-page titles.
-- [ ] Add per-page descriptions.
-- [ ] Add Open Graph metadata.
-- [ ] Add social preview images where useful.
-- [ ] Confirm sitemap generation.
-- [ ] Confirm canonical URLs.
-- [ ] Confirm `CNAME` behavior in published repo.
+- [x] Add per-page titles.
+- [x] Add per-page descriptions.
+- [x] Add Open Graph metadata.
+- [x] Add social preview images where useful.
+- [x] Confirm sitemap generation.
+- [x] Confirm canonical URLs.
+- [x] Confirm `CNAME` behavior in published repo.
+
+Notes:
+
+- Head metadata now generates per-page titles, page/archive/artwork descriptions, canonical links, Open Graph tags, and Twitter summary-card tags.
+- Artwork descriptions are generated from title, year, and medium when an explicit description is not present.
+- Social preview images use the page image when available and fall back to the selected homepage artwork image.
+- Production SEO check built to `/tmp/kronako-seo-check` with `https://www.jacobgiberson.com/` and confirmed canonical and `og:url` output.
+- Hugo generated `sitemap.xml` successfully during the production SEO check.
+- The sibling published repo still contains `CNAME` with `jacobgiberson.com`.
+- A clean production `hugo` build completes without warnings or errors after the SEO pass.
 
 ## 15. Build And Deploy Workflow
 
