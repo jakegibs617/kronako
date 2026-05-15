@@ -1,0 +1,18 @@
+{{ $facts := slice }}
+{{ with .Params.year }}{{ $facts = $facts | append (dict "label" "Year" "value" .) }}{{ end }}
+{{ with .Params.medium }}{{ $facts = $facts | append (dict "label" "Medium" "value" .) }}{{ end }}
+{{ with .Params.dimensions }}{{ $facts = $facts | append (dict "label" "Dimensions" "value" .) }}{{ end }}
+{{ with .Params.series }}{{ $facts = $facts | append (dict "label" "Series" "value" .) }}{{ end }}
+{{ with .Params.availability }}
+	{{ if ne . "unknown" }}{{ $facts = $facts | append (dict "label" "Availability" "value" (humanize .)) }}{{ end }}
+{{ end }}
+{{ if gt (len $facts) 0 }}
+	<dl class="artwork-facts">
+		{{ range $facts }}
+			<div>
+				<dt>{{ .label }}</dt>
+				<dd>{{ .value }}</dd>
+			</div>
+		{{ end }}
+	</dl>
+{{ end }}

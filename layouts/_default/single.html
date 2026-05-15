@@ -6,14 +6,19 @@
 					<a href="{{ . }}" aria-label="Open full image">
 						<img src="{{ . }}" alt="{{ $.Params.alt | default $.Title }}">
 					</a>
+				{{ else }}
+					<div class="artwork-detail__placeholder" aria-hidden="true"></div>
 				{{ end }}
 			</div>
 			<div class="artwork-detail__content">
 				<a class="back-link" href="{{ printf "/%s/" .Section | relURL }}">Back to {{ humanize .Section }}</a>
 				<h1>{{ .Title }}</h1>
-				{{ partial "metadata" . }}
+				{{ partial "artwork-facts" . }}
 				{{ with .Content }}
 					<div class="prose">{{ . }}</div>
+				{{ end }}
+				{{ with .Params.image }}
+					<a class="button button--secondary" href="{{ . }}" target="_blank" rel="noreferrer">View full image</a>
 				{{ end }}
 				{{ with .Params.purchase_link }}
 					<a class="button" href="{{ . }}" target="_blank" rel="noreferrer">Buy Print</a>

@@ -165,13 +165,22 @@ Notes:
 
 ## 10. Artwork Detail Pages
 
-- [ ] Display main artwork image prominently.
-- [ ] Display title and metadata.
-- [ ] Display description/body content.
-- [ ] Add previous/next links.
-- [ ] Add back-to-section link.
-- [ ] Add improved full-image/lightbox behavior.
-- [ ] Verify pages with incomplete metadata still look good.
+- [x] Display main artwork image prominently.
+- [x] Display title and metadata.
+- [x] Display description/body content.
+- [x] Add previous/next links.
+- [x] Add back-to-section link.
+- [x] Add improved full-image/lightbox behavior.
+- [x] Verify pages with incomplete metadata still look good.
+
+Notes:
+
+- Artwork detail pages now use a large contained image area with the title and metadata in a side panel.
+- Added a reusable `artwork-facts` partial for year, medium, dimensions, series, and public availability.
+- Detail pages render body content when present and omit empty metadata fields cleanly.
+- Added back-to-section links, previous/next navigation, and a visible `View full image` action that opens the source image directly.
+- Detail pages without images fall back to a stable placeholder block.
+- A clean `hugo` build completes without warnings or errors after the detail pass.
 
 ## 11. About And Contact
 
