@@ -14,7 +14,7 @@ tags:
   - photography
   - real-estate
   - interior
-image: https://res.cloudinary.com/jakegibs617/image/upload/f_auto,w_500/v1544403402/best-uncropped_-_2.png
+image: https://res.cloudinary.com/jakegibs617/image/upload/f_auto,q_auto,w_500/v1544403402/best-uncropped_-_2.png
 alt: "Real estate photography for a Newton property interior."
 ---
 
@@ -69,5 +69,3 @@ alt: "Real estate photography for a Newton property interior."
     12
     <img src="https://res.cloudinary.com/jakegibs617/image/upload/c_scale,w_500/v1544403402/best-uncropped_-_13.png">
   </div>
-
-  

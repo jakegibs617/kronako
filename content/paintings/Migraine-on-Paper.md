@@ -15,11 +15,10 @@ tags:
   - graphite
   - acrylic
   - paper
-image: https://res.cloudinary.com/jakegibs617/image/upload/f_auto,q_99/v1558221448/migraine-on-paper.png
+image: https://res.cloudinary.com/jakegibs617/image/upload/f_auto,q_auto/v1558221448/migraine-on-paper.png
 alt: "Migraine on Paper, a 2011 ink, graphite, and acrylic work on paper by Jacob Giberson."
 dateCreated: 2011
 ---
-
 
 
 

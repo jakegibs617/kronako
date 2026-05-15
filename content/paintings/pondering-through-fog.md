@@ -14,9 +14,8 @@ tags:
   - oil
   - canvas
   - figurative
-image: https://res.cloudinary.com/jakegibs617/image/upload/v1619694470/pondering_through_fog.jpg
+image: https://res.cloudinary.com/jakegibs617/image/upload/f_auto,q_auto/v1619694470/pondering_through_fog.jpg
 alt: "Pondering Through the Fog, a 2021 oil painting on canvas by Jacob Giberson."
 dateCreated: 2021
 ---
-
 

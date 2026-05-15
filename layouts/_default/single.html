@@ -4,7 +4,7 @@
 			<div class="artwork-detail__media">
 				{{ with .Params.image }}
 					<a href="{{ . }}" aria-label="Open full image">
-						<img src="{{ . }}" alt="{{ $.Params.alt | default $.Title }}">
+						<img src="{{ . }}" alt="{{ $.Params.alt | default $.Title }}" decoding="async" fetchpriority="high">
 					</a>
 				{{ else }}
 					<div class="artwork-detail__placeholder" aria-hidden="true"></div>

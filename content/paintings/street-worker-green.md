@@ -13,8 +13,7 @@ tags:
   - painting
   - spray-paint
   - canvas
-image: https://res.cloudinary.com/jakegibs617/image/upload/v1558221481/street-worker-green.png
+image: https://res.cloudinary.com/jakegibs617/image/upload/f_auto,q_auto/v1558221481/street-worker-green.png
 alt: "Street Worker Green, a 2013 spray paint work on canvas by Jacob Giberson."
 dateCreated: 2013
 ---
-

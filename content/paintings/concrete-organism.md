@@ -14,8 +14,7 @@ tags:
   - spray-paint
   - concrete
   - canvas
-image: https://res.cloudinary.com/jakegibs617/image/upload/v1558221537/Concrete-organism.png
+image: https://res.cloudinary.com/jakegibs617/image/upload/f_auto,q_auto/v1558221537/Concrete-organism.png
 alt: "Concrete Organism, a 2013 spray paint and concrete work on canvas by Jacob Giberson."
 dateCreated: 2013
 ---
-

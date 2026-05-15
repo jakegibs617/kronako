@@ -14,7 +14,7 @@ tags:
   - photography
   - interior
   - documentation
-image: https://res.cloudinary.com/jakegibs617/image/upload/c_crop,h_300,w_400,x_1268/v1544441430/UNADJUSTEDNONRAW_thumb_11e5.png
+image: https://res.cloudinary.com/jakegibs617/image/upload/f_auto,q_auto,c_crop,h_300,w_400,x_1268/v1544441430/UNADJUSTEDNONRAW_thumb_11e5.png
 alt: "Panoramic interior photo of a painted and staged property."
 ---
 <div>

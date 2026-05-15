@@ -14,11 +14,10 @@ tags:
   - oil
   - canvas
   - figurative
-image: https://res.cloudinary.com/jakegibs617/image/upload/v1569968255/hellboy-web
+image: https://res.cloudinary.com/jakegibs617/image/upload/f_auto,q_auto/v1569968255/hellboy-web
 alt: "Clash of Marvelinity, a 2019 oil painting on canvas by Jacob Giberson."
 dateCreated: 2019
 purchase_link: "https://fineartamerica.com/featured/clash-of-marvelinity-jacob-giberson.html"
 ---
-
 
 

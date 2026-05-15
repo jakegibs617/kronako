@@ -13,8 +13,7 @@ tags:
   - painting
   - spray-paint
   - panel
-image: https://res.cloudinary.com/jakegibs617/image/upload/v1558221592/waiting-room.png
+image: https://res.cloudinary.com/jakegibs617/image/upload/f_auto,q_auto/v1558221592/waiting-room.png
 alt: "Waiting Room, a 2014 spray paint work on panel by Jacob Giberson."
 dateCreated: 2014
 ---
-

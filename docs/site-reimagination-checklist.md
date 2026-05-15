@@ -201,13 +201,23 @@ Notes:
 
 ## 12. Images
 
-- [ ] Locate all source artwork images.
-- [ ] Standardize image paths.
-- [ ] Add alt text for each artwork image.
-- [ ] Optimize image sizes for web.
-- [ ] Add responsive image handling if feasible.
-- [ ] Confirm lightbox/full-view images load correctly.
-- [ ] Check for broken image links.
+- [x] Locate all source artwork images.
+- [x] Standardize image paths.
+- [x] Add alt text for each artwork image.
+- [x] Optimize image sizes for web.
+- [x] Add responsive image handling if feasible.
+- [x] Confirm lightbox/full-view images load correctly.
+- [x] Check for broken image links.
+
+Notes:
+
+- Primary painting and photo images are remote Cloudinary URLs; no local source artwork files are currently stored in the repo.
+- Standardized primary artwork/photo front matter images to Cloudinary `f_auto,q_auto` transforms where applicable.
+- Existing artwork/photo pages already include `alt` text for each primary image.
+- Artwork cards now use `loading="lazy"` and `decoding="async"`; detail images use `decoding="async"` and `fetchpriority="high"`.
+- Full-image actions use the same primary Cloudinary URLs and were confirmed in generated detail markup.
+- Checked all primary painting/photo image URLs with `curl -L`; every URL returned HTTP 200.
+- A clean `hugo --cleanDestinationDir --ignoreCache` build completes without warnings or errors after the image pass.
 
 ## 13. Accessibility
 

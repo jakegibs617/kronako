@@ -14,7 +14,7 @@ tags:
   - photography
   - interior
   - documentation
-image: https://res.cloudinary.com/jakegibs617/image/upload/f_auto,q_99/v1544441430/UNADJUSTEDNONRAW_thumb_1e66.png
+image: https://res.cloudinary.com/jakegibs617/image/upload/f_auto,q_auto/v1544441430/UNADJUSTEDNONRAW_thumb_1e66.png
 alt: "Interior painting documentation showing staged room color options and finished room photos."
 ---
 

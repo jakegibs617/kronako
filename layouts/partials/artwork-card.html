@@ -1,7 +1,7 @@
 <article class="artwork-card">
 	<a href="{{ .RelPermalink }}">
 		{{ with .Params.image }}
-			<img src="{{ . }}" alt="{{ $.Params.alt | default $.Title }}">
+			<img src="{{ . }}" alt="{{ $.Params.alt | default $.Title }}" loading="lazy" decoding="async">
 		{{ else }}
 			<div class="artwork-card__placeholder" aria-hidden="true"></div>
 		{{ end }}

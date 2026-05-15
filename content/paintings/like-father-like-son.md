@@ -14,8 +14,7 @@ tags:
   - acrylic
   - canvas
   - figurative
-image: https://res.cloudinary.com/jakegibs617/image/upload/f_auto,q_99/v1545963072/like-father-like-son.jpg
+image: https://res.cloudinary.com/jakegibs617/image/upload/f_auto,q_auto/v1545963072/like-father-like-son.jpg
 alt: "Like Father Like Son, a 2018 acrylic painting on canvas by Jacob Giberson."
 dateCreated: 2018
 ---
-

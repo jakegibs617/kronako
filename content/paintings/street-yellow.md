@@ -14,8 +14,7 @@ tags:
   - spray-paint
   - concrete
   - canvas
-image: https://res.cloudinary.com/jakegibs617/image/upload/v1558221569/street-yellow.png
+image: https://res.cloudinary.com/jakegibs617/image/upload/f_auto,q_auto/v1558221569/street-yellow.png
 alt: "Street Yellow, a 2013 spray paint and concrete work on canvas by Jacob Giberson."
 dateCreated: 2013
 ---
-

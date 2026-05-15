@@ -13,11 +13,10 @@ tags:
   - painting
   - spray-paint
   - panel
-image: https://res.cloudinary.com/jakegibs617/image/upload/v1558221848/farm-house.png
+image: https://res.cloudinary.com/jakegibs617/image/upload/f_auto,q_auto/v1558221848/farm-house.png
 alt: "Farm House, a 2015 spray paint work on panel by Jacob Giberson."
 dateCreated: 2015
 ---
-
 
 
 
