@@ -282,20 +282,31 @@ Notes:
 
 ## 16. QA
 
-- [ ] Run `hugo`.
-- [ ] Run `hugo server -D` and inspect locally.
-- [ ] Check homepage.
-- [ ] Check paintings archive.
-- [ ] Check photos archive.
-- [ ] Check project pages.
-- [ ] Check about/contact.
-- [ ] Check at least three artwork detail pages.
-- [ ] Check desktop viewport.
-- [ ] Check tablet viewport.
-- [ ] Check mobile viewport.
-- [ ] Check browser console for errors.
-- [ ] Check for broken links.
-- [ ] Check generated published output.
+- [x] Run `hugo`.
+- [x] Run `hugo server -D` and inspect locally.
+- [x] Check homepage.
+- [x] Check paintings archive.
+- [x] Check photos archive.
+- [x] Check project pages.
+- [x] Check about/contact.
+- [x] Check at least three artwork detail pages.
+- [x] Check desktop viewport.
+- [x] Check tablet viewport.
+- [x] Check mobile viewport.
+- [x] Check browser console for errors.
+- [x] Check for broken links.
+- [x] Check generated published output.
+
+Notes:
+
+- `hugo --cleanDestinationDir --ignoreCache` completes without warnings or errors.
+- Local server is running at `http://localhost:1415/` because port `1414` was already in use.
+- HTTP smoke checks returned `200` for home, paintings, photos, projects, About, sitemap, one photo detail page, one project page, and three painting detail pages.
+- Browser screenshots were reviewed at desktop, tablet, and mobile widths; Cloudinary artwork images load after allowing network images to settle.
+- Browser QA across home, archives, About, project, and three detail pages found no console warnings/errors and no broken images on those pages.
+- Local generated-output crawl checked 46 HTML files and found no missing local `href` or `src` targets.
+- Removed the stale `static/layouts/shortcodes/lbimg.html` file so Hugo no longer publishes template-source HTML into the public site.
+- Rebuilt `kronako/public` and regenerated the sibling `jakegibs617.github.io` output after the cleanup.
 
 ## 17. Launch Readiness
 
