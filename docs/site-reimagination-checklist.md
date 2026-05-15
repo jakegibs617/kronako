@@ -146,13 +146,22 @@ Notes:
 
 ## 9. Artwork Index Pages
 
-- [ ] Build painting archive page.
-- [ ] Build photo archive page.
-- [ ] Display thumbnail, title, year, and medium/category.
-- [ ] Add empty-state handling if metadata is missing.
-- [ ] Add optional filters or archive controls.
-- [ ] Verify archive pages work without JavaScript.
-- [ ] Verify archive pages on mobile.
+- [x] Build painting archive page.
+- [x] Build photo archive page.
+- [x] Display thumbnail, title, year, and medium/category.
+- [x] Add empty-state handling if metadata is missing.
+- [x] Add optional filters or archive controls.
+- [x] Verify archive pages work without JavaScript.
+- [x] Verify archive pages on mobile.
+
+Notes:
+
+- Painting and photo archives now render through the shared section list template and artwork cards.
+- Cards display thumbnail, title, year, medium/category, dimensions or series when present, and gracefully omit missing fields.
+- Added a no-JavaScript archive controls partial with year chips and tag links.
+- Empty sections render a clear empty state, and pages with missing images use the card placeholder.
+- Mobile archive behavior uses the existing responsive grid and collapses archive controls to one column.
+- A clean `hugo` build completes without warnings or errors after the archive pass.
 
 ## 10. Artwork Detail Pages
 

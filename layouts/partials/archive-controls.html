@@ -1,0 +1,36 @@
+{{ $pages := .Pages }}
+{{ $years := slice }}
+{{ $tags := slice }}
+{{ range $pages }}
+	{{ with .Params.year }}{{ $years = $years | append . }}{{ end }}
+	{{ range .Params.tags }}{{ $tags = $tags | append . }}{{ end }}
+{{ end }}
+{{ $years = sort (uniq $years) "value" "desc" }}
+{{ $tags = sort (uniq $tags) }}
+{{ if or (gt (len $years) 0) (gt (len $tags) 0) }}
+	<details class="archive-controls">
+		<summary>Archive controls</summary>
+		<div class="archive-controls__groups">
+			{{ if gt (len $years) 0 }}
+				<div class="archive-controls__group">
+					<h2>Years</h2>
+					<div class="chip-list">
+						{{ range $years }}
+							<span>{{ . }}</span>
+						{{ end }}
+					</div>
+				</div>
+			{{ end }}
+			{{ if gt (len $tags) 0 }}
+				<div class="archive-controls__group">
+					<h2>Tags</h2>
+					<div class="chip-list">
+						{{ range $tags }}
+							<a href="{{ printf "/tags/%s/" (. | urlize) | relURL }}">{{ . }}</a>
+						{{ end }}
+					</div>
+				</div>
+			{{ end }}
+		</div>
+	</details>
+{{ end }}
