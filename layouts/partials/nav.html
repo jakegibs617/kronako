@@ -3,8 +3,6 @@
 	{{ range slice
 		(dict "label" "Home" "url" "/")
 		(dict "label" "Paintings" "url" "/paintings/")
-		(dict "label" "Photos" "url" "/photos/")
-		(dict "label" "Projects" "url" "/projects/")
 		(dict "label" "About" "url" "/about/")
 	}}
 		{{ $url := .url | relURL }}

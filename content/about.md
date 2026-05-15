@@ -15,7 +15,7 @@ The final stage is often built in oil. That slower material lets different visua
 
 ## Bio
 
-Jacob Giberson is an artist working across painting, photography, and selected project-based work. His studio practice centers on layered surfaces, figurative interruptions, and the psychological charge that appears when abstraction and representation share the same space.
+Jacob Giberson is an artist working across painting and selected project-based work. His studio practice centers on layered surfaces, figurative interruptions, and the psychological charge that appears when abstraction and representation share the same space.
 
 ## Contact
 

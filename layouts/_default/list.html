@@ -7,7 +7,7 @@
 
 	{{ $pages := sort .Pages "Params.weight" "asc" }}
 	{{ if gt (len $pages) 0 }}
-		{{ if in (slice "paintings" "photos") .Type }}
+		{{ if eq .Type "paintings" }}
 			{{ partial "archive-controls" . }}
 		{{ end }}
 		<div class="artwork-grid">

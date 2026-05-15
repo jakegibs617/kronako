@@ -3,11 +3,10 @@
 ## Summary
 
 - Paintings: 15 pages in `content/paintings`.
-- Photos: 2 pages in `content/photos`.
 - Projects: 1 page in `content/projects`.
 - Blog: 1 page in `content/blogs`.
 - About: 1 page at `content/about.md`.
-- Referenced painting/photo image URLs were checked with `curl -L` and all returned HTTP 200.
+- Referenced painting image URLs were checked with `curl -L` and all returned HTTP 200.
 
 ## Paintings
 
@@ -29,13 +28,6 @@
 | `content/paintings/two-eight.md` | Two Eight | 2018 | Acrylic on Canvas | OK |
 | `content/paintings/waiting-room.md` | Waiting Room | 2014 | Spray Paint on Panel | OK |
 
-## Photos
-
-| File | Title | Image |
-| --- | --- | --- |
-| `content/photos/interior-painting.md` | Interior Painting | OK |
-| `content/photos/panorama.md` | Panorama | OK |
-
 ## Projects
 
 | File | Title | Notes |
@@ -53,18 +45,17 @@
 - Paintings use `dateCreated`; the redesign model should normalize this to `year`.
 - Artwork pages do not yet include `alt`, `featured`, `weight`, `series`, `availability`, or normalized `tags`.
 - `content/paintings/scarred-perceptions.md` includes an extra `titled` field that appears to be a typo.
-- Photo pages only include `title`, `date`, `draft`, and `image`; they need category/medium, alt text, and optional archive ordering.
 - Project pages need preview/thumbnail metadata if projects remain visible in homepage/archive cards.
 
 ## Description Gaps
 
 - Painting pages currently have no body descriptions.
-- Photo pages have body copy, but much of the visual structure is inline HTML that should eventually become template or shortcode-driven.
 - About content should be rewritten during the About and Contact section.
 
 ## Retired Content
 
 - `content/photos/realestate-newton.md` was removed from the launch path to retire the real estate photography portion of the site.
+- `content/photos/interior-painting.md` and `content/photos/panorama.md` were removed from the launch path when the full Photos route was retired.
 
 ## Titles And Slugs To Review
 

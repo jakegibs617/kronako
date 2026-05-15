@@ -1,5 +1,5 @@
 {{ define "main" }}
-	{{ if in (slice "paintings" "photos") .Type }}
+	{{ if eq .Type "paintings" }}
 		<article class="artwork-detail">
 			<div class="artwork-detail__media">
 				{{ with .Params.image }}

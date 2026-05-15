@@ -60,7 +60,6 @@ Create new content with Hugo archetypes:
 
 ```sh
 hugo new paintings/example-title.md
-hugo new photos/example-title.md
 hugo new projects/example-title.md
 ```
 

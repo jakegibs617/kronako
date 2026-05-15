@@ -4,7 +4,6 @@
 
 - Home: `/`
 - Paintings: `/paintings/`
-- Photos: `/photos/`
 - Projects: `/projects/`
 - About: `/about/`
 
@@ -12,7 +11,7 @@ Contact should live inside About for the first redesign pass. A separate `/conta
 
 ## Archive Strategy
 
-Paintings and photos should remain separate top-level archives for now. They have different browsing contexts and metadata needs, and the current content volume is small enough that separate archives will keep the navigation clear.
+The Photos route has been retired for launch. Paintings remain the primary archive, with projects as a secondary top-level section.
 
 Projects should remain top-level but secondary in presentation. They belong in navigation and homepage entry links, but artwork should remain the dominant first-screen experience.
 
@@ -21,8 +20,6 @@ Projects should remain top-level but secondary in presentation. They belong in n
 - `/` - selected work and primary entry points.
 - `/paintings/` - painting archive.
 - `/paintings/{slug}/` - painting detail.
-- `/photos/` - photo archive.
-- `/photos/{slug}/` - photo detail.
 - `/projects/` - project archive.
 - `/projects/{slug}/` - project detail.
 - `/about/` - artist statement, bio, and contact details.

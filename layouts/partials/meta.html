@@ -1,7 +1,7 @@
-{{ $defaultDescription := "Paintings, photography, projects, and studio notes from artist Jacob Giberson." }}
+{{ $defaultDescription := "Paintings and studio notes from artist Jacob Giberson." }}
 {{ $description := .Description }}
 {{ if not $description }}
-	{{ if in (slice "paintings" "photos") .Type }}
+	{{ if eq .Type "paintings" }}
 		{{ $details := slice }}
 		{{ $pageTitle := strings.TrimSuffix "." .Title }}
 		{{ with .Params.year }}{{ $details = $details | append . }}{{ end }}
