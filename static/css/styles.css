@@ -768,9 +768,23 @@ div#prev_button a:before {
 	max-width: var(--container-narrow);
 }
 
+.prose h2 {
+	margin-top: var(--space-6);
+	font-size: clamp(1.5rem, 3vw, 2.2rem);
+}
+
+.prose h2:first-child {
+	margin-top: 0;
+}
+
 .prose p,
 .prose li {
 	color: var(--color-muted);
+}
+
+.prose a {
+	color: var(--color-accent);
+	font-weight: 700;
 }
 
 .prose .grid {

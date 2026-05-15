@@ -184,12 +184,20 @@ Notes:
 
 ## 11. About And Contact
 
-- [ ] Draft updated artist statement.
-- [ ] Draft concise bio.
-- [ ] Add contact email/link.
-- [ ] Add social/profile links if desired.
-- [ ] Add optional CV/exhibitions block.
-- [ ] Style About page consistently with portfolio pages.
+- [x] Draft updated artist statement.
+- [x] Draft concise bio.
+- [x] Add contact email/link.
+- [x] Add social/profile links if desired.
+- [x] Add optional CV/exhibitions block.
+- [x] Style About page consistently with portfolio pages.
+
+Notes:
+
+- Replaced the legacy About partial rendering with editable Markdown content in `content/about.md`.
+- Drafted a refreshed artist statement from the existing process copy, keeping the same ideas but tightening the language.
+- Added a concise bio, email link, Instagram link, and a simple CV/exhibition availability note.
+- About now uses the shared page template and prose styling for consistent spacing, headings, and links.
+- A clean `hugo` build completes without warnings or errors after the About pass.
 
 ## 12. Images
 

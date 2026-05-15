@@ -32,11 +32,7 @@
 				<h1>{{ .Title }}</h1>
 			</header>
 			<div class="prose">
-				{{ if eq .Type "page" }}
-					{{ partial "about" . }}
-				{{ else }}
-					{{ .Content }}
-				{{ end }}
+				{{ .Content }}
 			</div>
 		</article>
 	{{ end }}
