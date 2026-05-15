@@ -129,12 +129,20 @@ Notes:
 
 ## 8. Homepage
 
-- [ ] Show selected works immediately.
-- [ ] Add curated homepage ordering.
-- [ ] Add entry links to Paintings, Photos, Projects, and About.
-- [ ] Include concise artist/site identity.
-- [ ] Avoid oversized intro copy that delays artwork.
-- [ ] Verify homepage has strong mobile composition.
+- [x] Show selected works immediately.
+- [x] Add curated homepage ordering.
+- [x] Add entry links to Paintings, Photos, Projects, and About.
+- [x] Include concise artist/site identity.
+- [x] Avoid oversized intro copy that delays artwork.
+- [x] Verify homepage has strong mobile composition.
+
+Notes:
+
+- Homepage uses `featured = true` works sorted by `weight`, so selected work appears in curated order.
+- The first viewport now pairs concise site identity with the selected-work grid instead of a full-screen intro.
+- Entry links point to Paintings, Photos, Projects, and About with short supporting labels.
+- Mobile CSS collapses the homepage to a single-column flow, removes sticky intro behavior, and resets the featured-card span.
+- A clean `hugo` build completes without warnings or errors after the homepage pass.
 
 ## 9. Artwork Index Pages
 

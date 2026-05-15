@@ -502,12 +502,23 @@ div#prev_button a:before {
 
 .home-gallery {
 	display: grid;
+	grid-template-columns: minmax(220px, 0.34fr) minmax(0, 1fr);
 	gap: var(--space-6);
+	align-items: start;
 }
 
 .home-gallery__intro,
 .page-header {
 	max-width: var(--container-narrow);
+}
+
+.home-gallery__intro {
+	position: sticky;
+	top: 104px;
+}
+
+.home-gallery__intro h1 {
+	font-size: clamp(2.4rem, 5vw, 4.5rem);
 }
 
 .home-gallery__intro p,
@@ -522,7 +533,11 @@ div#prev_button a:before {
 }
 
 .artwork-grid--featured {
-	grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.artwork-grid--featured .artwork-card:first-child {
+	grid-column: span 2;
 }
 
 .artwork-card {
@@ -582,8 +597,9 @@ div#prev_button a:before {
 }
 
 .entry-links a {
-	display: flex;
-	align-items: center;
+	display: grid;
+	align-content: center;
+	gap: var(--space-2);
 	min-height: 92px;
 	padding: var(--space-4);
 	border: 1px solid var(--color-line);
@@ -591,6 +607,13 @@ div#prev_button a:before {
 	background: var(--color-surface);
 	font-family: var(--font-serif);
 	font-size: 1.45rem;
+}
+
+.entry-links small {
+	color: var(--color-muted);
+	font-family: var(--font-sans);
+	font-size: 0.85rem;
+	line-height: 1.35;
 }
 
 .page-header {
@@ -727,8 +750,21 @@ div#prev_button a:before {
 
 	.entry-links,
 	.artwork-detail,
+	.home-gallery,
 	.work-nav {
 		grid-template-columns: 1fr;
+	}
+
+	.home-gallery__intro {
+		position: static;
+	}
+
+	.artwork-grid--featured {
+		grid-template-columns: 1fr;
+	}
+
+	.artwork-grid--featured .artwork-card:first-child {
+		grid-column: auto;
 	}
 
 	.artwork-detail__content {
