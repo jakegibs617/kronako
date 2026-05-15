@@ -4,6 +4,8 @@
   "description": "hugo site portfolio",
   "main": "index.js",
   "scripts": {
+    "build": "hugo --cleanDestinationDir --ignoreCache",
+    "deploy:pages": "./scripts/deploy-pages.sh",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {

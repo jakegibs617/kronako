@@ -262,14 +262,23 @@ Notes:
 
 ## 15. Build And Deploy Workflow
 
-- [ ] Decide generated output destination.
-- [ ] Add deploy instructions to README.
-- [ ] Add optional deploy script.
-- [ ] Build `kronako` into `jakegibs617.github.io`.
-- [ ] Review generated output diff.
-- [ ] Commit source changes in `kronako`.
-- [ ] Commit generated output in `jakegibs617.github.io`.
+- [x] Decide generated output destination.
+- [x] Add deploy instructions to README.
+- [x] Add optional deploy script.
+- [x] Build `kronako` into `jakegibs617.github.io`.
+- [x] Review generated output diff.
+- [x] Commit source changes in `kronako`.
+- [x] Commit generated output in `jakegibs617.github.io`.
 - [ ] Push both repositories.
+
+Notes:
+
+- Generated output destination remains the sibling `../jakegibs617.github.io` repository for this phase.
+- Added README deploy instructions and npm aliases for production build and Pages output.
+- Added `scripts/deploy-pages.sh`, which runs Hugo with `--cleanDestinationDir --ignoreCache` into the sibling Pages repository.
+- Added `static/CNAME` so clean generated output preserves the custom domain file.
+- Built the redesigned site into `jakegibs617.github.io`; reviewed the generated diff, including redesigned HTML/CSS, removed stale generated pagination/alias pages, removed tracked `.DS_Store` files, and new tag archive output.
+- Push is intentionally left for after local review.
 
 ## 16. QA
 

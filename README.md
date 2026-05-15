@@ -22,6 +22,38 @@ hugo
 
 The generated site outputs to `public/` by default. The current publishing path remains the sibling `jakegibs617.github.io` repository for GitHub Pages output until the deployment workflow is revisited later in the redesign.
 
+## Deploy To GitHub Pages
+
+The generated output destination for this phase is the sibling Pages repository:
+
+```text
+../jakegibs617.github.io
+```
+
+Preview the production output without touching the Pages repository:
+
+```sh
+hugo --cleanDestinationDir --ignoreCache
+```
+
+Build the production site into the Pages repository:
+
+```sh
+./scripts/deploy-pages.sh
+```
+
+Then review and commit the generated output separately:
+
+```sh
+cd ../jakegibs617.github.io
+git status --short
+git diff --stat
+git add .
+git commit -m "Publish redesigned site"
+```
+
+The source repository and generated Pages repository should be committed independently. Push both repositories only after reviewing the local build and generated diff.
+
 ## Creating Content
 
 Create new content with Hugo archetypes:
