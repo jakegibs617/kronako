@@ -22,34 +22,34 @@ alt: "Interior painting documentation showing staged room color options and fini
 <br>
 
 <div style="width:100%;text-align:center;">
-	<img style="width:30%; margin:5px;" src="https://res.cloudinary.com/jakegibs617/image/upload/c_scale,w_500/v1544442996/opt-1_bed-white.webp">
-	<img style="width:30%;margin:5px;" src="https://res.cloudinary.com/jakegibs617/image/upload/c_scale,w_500/v1544442996/opt-2_bed-blue.webp">
-	<img style="width:30%;margin:5px;" src="https://res.cloudinary.com/jakegibs617/image/upload/c_scale,w_500/v1544442996/opt-3_kitchen-yellow.webp">
+	<img style="width:30%; margin:5px;" src="https://res.cloudinary.com/jakegibs617/image/upload/c_scale,w_500/v1544442996/opt-1_bed-white.webp" alt="Bedroom wall color mockup with white paint.">
+	<img style="width:30%;margin:5px;" src="https://res.cloudinary.com/jakegibs617/image/upload/c_scale,w_500/v1544442996/opt-2_bed-blue.webp" alt="Bedroom wall color mockup with blue paint.">
+	<img style="width:30%;margin:5px;" src="https://res.cloudinary.com/jakegibs617/image/upload/c_scale,w_500/v1544442996/opt-3_kitchen-yellow.webp" alt="Kitchen wall color mockup with yellow paint.">
 </div>
 
 <div class="grid">
   <div class="card">
     1
-    <img src="https://res.cloudinary.com/jakegibs617/image/upload/c_scale,w_500/v1544441430/UNADJUSTEDNONRAW_thumb_1e7e.webp">
+    <img src="https://res.cloudinary.com/jakegibs617/image/upload/c_scale,w_500/v1544441430/UNADJUSTEDNONRAW_thumb_1e7e.webp" alt="Finished interior painting detail, photo 1.">
   </div>
   <div class="card">
     2
-    <img src="https://res.cloudinary.com/jakegibs617/image/upload/c_scale,w_500/v1544441430/UNADJUSTEDNONRAW_thumb_1e7b.webp">
+    <img src="https://res.cloudinary.com/jakegibs617/image/upload/c_scale,w_500/v1544441430/UNADJUSTEDNONRAW_thumb_1e7b.webp" alt="Finished interior painting detail, photo 2.">
   </div>
   <div class="card">
     3
-    <img src="https://res.cloudinary.com/jakegibs617/image/upload/c_scale,w_500/v1544441430/UNADJUSTEDNONRAW_thumb_1e66.webp">
+    <img src="https://res.cloudinary.com/jakegibs617/image/upload/c_scale,w_500/v1544441430/UNADJUSTEDNONRAW_thumb_1e66.webp" alt="Finished interior painting detail, photo 3.">
   </div>
   <div class="card">
     4
-    <img src="https://res.cloudinary.com/jakegibs617/image/upload/c_scale,w_500/v1544441430/UNADJUSTEDNONRAW_thumb_1e7b.webp">
+    <img src="https://res.cloudinary.com/jakegibs617/image/upload/c_scale,w_500/v1544441430/UNADJUSTEDNONRAW_thumb_1e7b.webp" alt="Finished interior painting detail, photo 4.">
   </div>
   <div class="card">
     5
-    <img src="https://res.cloudinary.com/jakegibs617/image/upload/c_scale,w_500/v1544441430/UNADJUSTEDNONRAW_thumb_1e7a.webp">
+    <img src="https://res.cloudinary.com/jakegibs617/image/upload/c_scale,w_500/v1544441430/UNADJUSTEDNONRAW_thumb_1e7a.webp" alt="Finished interior painting detail, photo 5.">
   </div>
   <div class="card">
     6
-    <img src="https://res.cloudinary.com/jakegibs617/image/upload/c_scale,w_500/v1544441430/UNADJUSTEDNONRAW_thumb_1e7f.webp">
+    <img src="https://res.cloudinary.com/jakegibs617/image/upload/c_scale,w_500/v1544441430/UNADJUSTEDNONRAW_thumb_1e7f.webp" alt="Finished interior painting detail, photo 6.">
   </div>
 </div>

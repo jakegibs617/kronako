@@ -3,7 +3,7 @@
 		<article class="artwork-detail">
 			<div class="artwork-detail__media">
 				{{ with .Params.image }}
-					<a href="{{ . }}" aria-label="Open full image">
+					<a href="{{ . }}" aria-label="Open full image for {{ $.Title }}">
 						<img src="{{ . }}" alt="{{ $.Params.alt | default $.Title }}" decoding="async" fetchpriority="high">
 					</a>
 				{{ else }}

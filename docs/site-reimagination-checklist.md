@@ -221,13 +221,24 @@ Notes:
 
 ## 13. Accessibility
 
-- [ ] Ensure semantic heading order.
-- [ ] Add meaningful alt text.
-- [ ] Ensure keyboard navigation works.
-- [ ] Ensure visible focus states.
-- [ ] Check color contrast.
-- [ ] Avoid text overlapping images or controls.
-- [ ] Test with reduced viewport widths.
+- [x] Ensure semantic heading order.
+- [x] Add meaningful alt text.
+- [x] Ensure keyboard navigation works.
+- [x] Ensure visible focus states.
+- [x] Check color contrast.
+- [x] Avoid text overlapping images or controls.
+- [x] Test with reduced viewport widths.
+
+Notes:
+
+- Generated pages use semantic `h1`/`h2` ordering across home, archive, detail, and About templates.
+- Added missing `alt` text to older inline photo-story images in the photo page bodies.
+- Navigation, archive controls, artwork cards, full-image links, and previous/next links are keyboard-accessible native elements.
+- Focus states now cover links, buttons, and archive `summary` controls.
+- Added reduced-motion CSS to disable smooth scrolling and transitions for users who request it.
+- Palette contrast was reviewed against the design tokens; body text, links, controls, and focus outlines remain high-contrast on the neutral backgrounds.
+- Local server checks returned HTTP 200 for homepage, paintings, About, and sample detail pages at `http://localhost:1414/`.
+- A clean `hugo --cleanDestinationDir --ignoreCache` build completes without warnings or errors after the accessibility pass.
 
 ## 14. SEO And Sharing
 
